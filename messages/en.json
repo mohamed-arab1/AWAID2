@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "home": "Home",
+    "whyUs": "Why Awaed?",
+    "ourStory": "Our Story",
+    "partners": "Partners",
+    "team": "Our People",
+    "services": "Services",
+    "debtCollection": "Debt Collection",
+    "assetRecovery": "Asset Recovery",
+    "storage": "Transport & Storage",
+    "auctions": "Vehicle Auctions",
+    "awaedKhair": "Awaed Khair",
+    "contact": "Contact Us",
+    "requestService": "Request Service",
+    "learnMore": "Learn more"
+  },
+  "footer": {
+    "tagline": "The integrated ecosystem for asset management and finance-entity debt collection",
+    "followUs": "Follow us",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "cookies": "Cookie Policy",
+    "rights": "All rights reserved. Awaed Al-Raqiya Group.",
+    "licensed": "Licensed by the Saudi Central Bank (SAMA)"
+  },
+  "common": {
+    "readMore": "Read more",
+    "backToServices": "Back to services",
+    "send": "Send",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "company": "Organization",
+    "message": "Message",
+    "subject": "Subject",
+    "required": "Required",
+    "success": "Thank you. We will contact you shortly.",
+    "address": "Address",
+    "alaoula": "Awaed Alaoula",
+    "musanda": "Al-Musanda Al-Raqiya"
+  }
+}
